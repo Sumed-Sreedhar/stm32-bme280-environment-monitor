@@ -1,2 +1,3 @@
 ../Core/Src/bme280.c:15:6:BME280_ReadChipID	80	static
 ../Core/Src/bme280.c:26:6:BME280_Init	32	static
+../Core/Src/bme280.c:41:6:BME280_ReadRaw	144	static

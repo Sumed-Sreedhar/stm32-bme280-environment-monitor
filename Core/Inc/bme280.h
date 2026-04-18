@@ -12,6 +12,7 @@
 
 void BME280_ReadChipID(void);
 void BME280_Init(void);
+void BME280_ReadRaw(void);
 
 
 #endif /* INC_BME280_H_ */
