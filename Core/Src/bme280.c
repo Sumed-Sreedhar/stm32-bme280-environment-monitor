@@ -11,8 +11,6 @@
 
 extern UART_HandleTypeDef huart2;
 extern I2C_HandleTypeDef hi2c1;
-extern chip_id;
-extern msg;
 
 void BME280_ReadChipID(void)
 {
@@ -23,4 +21,19 @@ void BME280_ReadChipID(void)
 
 	sprintf(msg, "Chip Id: 0X%02X\r\n", chip_id);
 	HAL_UART_Transmit(&huart2, (uint8_t*)msg, strlen(msg), 100);
+}
+
+void BME280_Init(void)
+{
+	uint8_t data;
+
+	data = 0X01;
+	HAL_I2C_Mem_Read(&hi2c1, 0X76<<1, 0XF2, 1, &data, 1, 100);
+
+	data = 0X27;
+	HAL_I2C_Mem_Read(&hi2c1, 0X76<<1, 0XF4, 1, &data, 1, 100);
+
+	data = 0X00;
+	HAL_I2C_Mem_Read(&hi2c1, 0X76<<1, 0XF5, 1, &data, 1, 100);
+
 }

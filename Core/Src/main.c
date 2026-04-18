@@ -98,6 +98,7 @@ int main(void)
   /* USER CODE BEGIN 2 */
   HAL_Delay(200);
   BME280_ReadChipID();
+  BME280_Init();
   /* USER CODE END 2 */
 
   /* Infinite loop */

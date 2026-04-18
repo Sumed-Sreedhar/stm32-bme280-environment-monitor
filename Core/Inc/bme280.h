@@ -11,6 +11,7 @@
 #include "main.h"
 
 void BME280_ReadChipID(void);
+void BME280_Init(void);
 
 
 #endif /* INC_BME280_H_ */
