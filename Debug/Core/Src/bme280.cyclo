@@ -1,3 +1,7 @@
-../Core/Src/bme280.c:15:6:BME280_ReadChipID	1
-../Core/Src/bme280.c:26:6:BME280_Init	1
-../Core/Src/bme280.c:41:6:BME280_ReadRaw	1
+../Core/Src/bme280.c:35:6:BME280_ReadChipID	1
+../Core/Src/bme280.c:46:6:BME280_Init	1
+../Core/Src/bme280.c:60:6:BME280_LoadCalibration	1
+../Core/Src/bme280.c:90:9:BME280_CompensateTemp	1
+../Core/Src/bme280.c:108:10:BME280_CompensatePressure	2
+../Core/Src/bme280.c:129:10:BME280_CompensateHumidity	3
+../Core/Src/bme280.c:151:6:BME280_ReadRaw	1
